@@ -4,7 +4,7 @@ Update of a template to PrimeVue 3 and Vue 3
 * Diamond (DONE)
 * Sapphire (IN PROGRESS)
 * Avalon (IN PROGRESS)
-* Serenity (IN PROGRESS)
+* Serenity (DONE)
 * Ultima (IN PROGRESS)
 * Apollo
 
