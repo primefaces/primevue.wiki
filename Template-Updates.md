@@ -6,10 +6,10 @@ Update of a template to PrimeVue 3 and Vue 3
 * Avalon (IN PROGRESS)
 * Serenity (DONE)
 * Ultima (IN PROGRESS)
-* Apollo
+* Apollo (IN PROGRESS)
 
 ## 23 Nov - 27 Nov 2020
-* Roma
+* Roma (IN PROGRESS)
 * Babylon
 
 ## 30 Nov - 04 Dec 2020
