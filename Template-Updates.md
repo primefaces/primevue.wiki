@@ -1,6 +1,6 @@
 Update of a template to PrimeVue 3.2.2 brings the following changes;
 
-* Styles of new PrimeNG components
+* Styles of new PrimeVue components
 * New component demos
 
 ## 8 - 19 February 2021
