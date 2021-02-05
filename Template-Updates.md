@@ -1,12 +1,23 @@
-Update of a template to PrimeVue 3 and Vue 3
+Update of a template to PrimeVue 3.2.2 brings the following changes;
 
-## 7 - 11 December 2020
-* Diamond (DONE)
-* Sapphire (DONE)
-* Avalon (DONE)
-* Serenity (DONE)
-* Ultima (DONE)
-* Apollo (DONE)
-* Roma (DONE)
-* Babylon (DONE)
-* Prestige (DONE)
+* Styles of new PrimeNG components
+* New component demos
+
+## 8 - 19 February 2021
+* Ultima
+
+## 22 - 26 February 2021
+* Diamond
+* Serenity
+
+## 1 - 5 March 2021
+* Avalon
+* Sapphire
+
+## 8 - 12 March 2021
+* Apollo
+* Roma
+
+## 15 - 19 March 2021 
+* Babylon
+* Prestige
