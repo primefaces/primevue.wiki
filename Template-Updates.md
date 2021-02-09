@@ -4,7 +4,7 @@ Update of a template to PrimeVue 3.2.2 brings the following changes;
 * New component demos
 
 ## 8 - 19 February 2021
-* Ultima
+* Ultima (IN PROGRESS)
 
 ## 22 - 26 February 2021
 * Diamond
