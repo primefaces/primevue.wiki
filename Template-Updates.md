@@ -7,7 +7,7 @@ Update of a template to PrimeVue 3.2.2 brings the following changes;
 * Ultima (IN PROGRESS)
 
 ## 22 - 26 February 2021
-* Diamond
+* Diamond (IN PROGRESS)
 * Serenity
 
 ## 1 - 5 March 2021
