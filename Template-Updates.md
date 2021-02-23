@@ -1,4 +1,4 @@
-Update of a template to PrimeVue 3.2.2 brings the following changes;
+Update of a template to PrimeVue 3.3.0 brings the following changes;
 
 * Styles of new PrimeVue components
 * New component demos
