@@ -4,11 +4,11 @@ Update of a template to PrimeVue 3.3.0 brings the following changes;
 * New component demos
 
 ## 8 - 19 February 2021
-* Ultima (IN PROGRESS)
+* Ultima (DONE)
 
 ## 22 - 26 February 2021
 * Diamond (IN PROGRESS)
-* Serenity
+* Serenity (IN PROGRESS)
 
 ## 1 - 5 March 2021
 * Avalon
