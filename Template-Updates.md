@@ -7,12 +7,12 @@ Update of a template to PrimeVue 3.3.0 brings the following changes;
 * Ultima (DONE)
 
 ## 22 - 26 February 2021
-* Diamond (IN PROGRESS)
-* Serenity (IN PROGRESS)
+* Diamond (DONE)
+* Serenity (DONE)
 
 ## 1 - 5 March 2021
-* Avalon
-* Sapphire
+* Avalon (IN PROGRESS)
+* Sapphire (IN PROGRESS)
 
 ## 8 - 12 March 2021
 * Apollo
