@@ -11,7 +11,7 @@ Update of a template to PrimeVue 3.3.0 brings the following changes;
 * Serenity (DONE)
 
 ## 1 - 5 March 2021
-* Avalon (IN PROGRESS)
+* Avalon (DONE)
 * Sapphire (IN PROGRESS)
 
 ## 8 - 12 March 2021
