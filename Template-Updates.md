@@ -12,11 +12,11 @@ Update of a template to PrimeVue 3.3.0 brings the following changes;
 
 ## 1 - 5 March 2021
 * Avalon (DONE)
-* Sapphire (IN PROGRESS)
+* Sapphire (DONE)
 
 ## 8 - 12 March 2021
-* Apollo
-* Roma
+* Apollo (IN PROGRESS)
+* Roma (IN PROGRESS)
 
 ## 15 - 19 March 2021 
 * Babylon
