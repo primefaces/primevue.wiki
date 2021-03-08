@@ -15,7 +15,7 @@ Update of a template to PrimeVue 3.3.0 brings the following changes;
 * Sapphire (DONE)
 
 ## 8 - 12 March 2021
-* Apollo (IN PROGRESS)
+* Apollo (DONE)
 * Roma (IN PROGRESS)
 
 ## 15 - 19 March 2021 
