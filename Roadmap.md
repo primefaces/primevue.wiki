@@ -8,7 +8,7 @@ Implement a separate virtual scroll component and also add virtual scroll suppor
 
 Better IDE support and tooling via extensions and built-in metadata.
 
-### Typescript
+### Typescript
 
 Review all typings and improve type declaration files.
 
