@@ -1,5 +1,7 @@
 Amazing new features and improvements are planned for the near future roadmap of PrimeVue.
 
+# PrimeVue 3 for Vue 3
+
 ### Virtual Scroll
 
 Implement a separate virtual scroll component and also add virtual scroll support to list/select components.
@@ -27,3 +29,7 @@ Enhance table selection with drawing and introduce cell selection.
 ### Menu Components
 
 Bring in templating support to menu components where items can be customized with slots. 
+
+# PrimeVue 2 for Vue 2
+
+Support for Vue 2 will no longer be available after June 1st 2021. It is suggested to migrated to 3.x for the best PrimeVue experience. 
