@@ -32,4 +32,4 @@ Bring in templating support to menu components where items can be customized wit
 
 # PrimeVue 2 for Vue 2
 
-Support for Vue 2 will no longer be available after June 1st 2021. It is suggested to migrated to 3.x for the best PrimeVue experience. 
+PrimeVue 2 is in maintenance mode with periodic updates, this means it will not be getting major new features as primary focus will be on defect fixes instead. It is suggested to migrated to 3.x for the best PrimeVue experience.
