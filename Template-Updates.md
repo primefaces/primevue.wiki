@@ -1,21 +1,19 @@
-Update of a template to PrimeVue 3.3.0 brings the following changes;
+Update of a template to PrimeVue 3.7.1 brings the following changes;
 
 * Styles of new PrimeVue components
-* New component demos
 
-## 8 - 19 February 2021
-* Ultima (DONE)
+## 8 September 2021
+* Freya (DONE)
+* Ultima
+* Diamond
 
-## 22 - 26 February 2021
-* Diamond (DONE)
-* Serenity (DONE)
+## 9 September 2021
+* Serenity
+* Sapphire
+* Avalon
+* Apollo
 
-## 1 - 5 March 2021
-* Avalon (DONE)
-* Sapphire (DONE)
-
-## 8 - 12 March 2021
-* Apollo (DONE)
-* Roma (DONE)
-* Babylon (DONE)
-* Prestige (DONE)
+## 10 September 2021
+* Roma
+* Babylon
+* Prestige
