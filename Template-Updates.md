@@ -4,8 +4,8 @@ Update of a template to PrimeVue 3.7.1 brings the following changes;
 
 ## 8 September 2021
 * Freya (DONE)
-* Ultima
-* Diamond
+* Ultima (DONE)
+* Diamond (DONE)
 
 ## 9 September 2021
 * Serenity
