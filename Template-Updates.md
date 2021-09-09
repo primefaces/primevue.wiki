@@ -10,8 +10,8 @@ Update of a template to PrimeVue 3.7.1 brings the following changes;
 * Sapphire (DONE)
 
 ## 9 September 2021
-* Avalon
-* Apollo
-* Roma
-* Babylon
-* Prestige
+* Avalon (DONE)
+* Apollo (DONE)
+* Roma (DONE)
+* Babylon (DONE)
+* Prestige (DONE)
