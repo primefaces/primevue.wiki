@@ -1,1 +1,17 @@
-This guide documents information about updating to a newer version of PrimeVue.
+# Migration Guide
+This guide provided information to consider when upgrading to a newer version of PrimeVue.
+
+## 3.9.0
+
+Slots have been refactored to use a new all lowercase convention with emphasis on ltr and rtl differences, following slots names have been replaced.
+
+| Component | Old Slot  | New Slot |
+| ------------- | ------------- | ------------- |
+| DataTable, DataView, TreeTable  | paginatorLeft  | paginatorstart  |
+| DataTable, DataView, TreeTable  | paginatorRight  | paginatorend  |
+| Paginator  | left  | start  |
+| Paginator  | right  | end  |
+| Toolbar  | left  | start  |
+| Toolbar  | right  | end  |
+| PickList  | sourceHeader  | sourceheader  |
+| PickList  | targetHeader  | targetheader  |
