@@ -1,4 +1,3 @@
-# Migration Guide
 This guide provided information to consider when upgrading to a newer version of PrimeVue.
 
 ## 3.9.0
