@@ -1,5 +1,12 @@
 This guide provided information to consider when upgrading to a newer version of PrimeVue.
 
+## 3.9.1
+
+| Component | Old Slot  | New Slot |
+| ------------- | ------------- | ------------- |
+| Toolbar  | left  | start  |
+| Toolbar  | right  | end  |
+
 ## 3.9.0
 
 Slots have been refactored to use a new all lowercase convention with emphasis on ltr and rtl differences, following slots names have been replaced.
@@ -10,7 +17,5 @@ Slots have been refactored to use a new all lowercase convention with emphasis o
 | DataTable, DataView, TreeTable  | paginatorRight  | paginatorend  |
 | Paginator  | left  | start  |
 | Paginator  | right  | end  |
-| Toolbar  | left  | start  |
-| Toolbar  | right  | end  |
 | PickList  | sourceHeader  | sourceheader  |
 | PickList  | targetHeader  | targetheader  |
