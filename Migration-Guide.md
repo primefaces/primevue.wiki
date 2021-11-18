@@ -1,0 +1,1 @@
+This guide documents information about updating to a newer version of PrimeVue.
