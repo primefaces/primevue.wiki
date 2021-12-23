@@ -8,13 +8,13 @@ Update of a template to PrimeVue 3.10.0 brings the following changes;
 * Ultima (DONE)
 * Diamond (DONE)
 * Apollo (DONE)
-* Serenity
-* Sapphire
+* Avalon (DONE)
+* Roma (DONE)
+* Babylon (DONE)
+* Serenity (DONE)
+* Sapphire (DONE)
 * Prestige (DONE)
 
 ## December 24 2021
 * Atlantis
 * Freya
-* Avalon
-* Roma
-* Babylon
