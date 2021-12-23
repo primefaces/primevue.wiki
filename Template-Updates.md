@@ -5,8 +5,9 @@ Update of a template to PrimeVue 3.10.0 brings the following changes;
 * Upgrade to PrimeIcons 5.0.0
 
 ## December 23 2021
-* Ultima
-* Diamond
+* Ultima (DONE)
+* Diamond (DONE)
+* Apollo (DONE)
 * Serenity
 * Sapphire
 * Prestige (DONE)
@@ -15,6 +16,5 @@ Update of a template to PrimeVue 3.10.0 brings the following changes;
 * Atlantis
 * Freya
 * Avalon
-* Apollo
 * Roma
 * Babylon
