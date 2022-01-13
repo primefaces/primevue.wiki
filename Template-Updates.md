@@ -1,6 +1,7 @@
 Update of a template to PrimeVue 3.10.0 brings the following changes;
 
 * Styles of new PrimeVue components
+* Upgrade to PrimeVue 3.10.0
 * Upgrade to PrimeFlex 3.1.2
 * Upgrade to PrimeIcons 5.0.0
 
